@@ -11,8 +11,8 @@ Every cell: SCF steps, then the energy difference to the reference in Ha. **Bold
 | MULTISECANT_MIXING, defaults | the current CP2K master | 3 of 26 | 0 of 26 |
 | MULTISECANT_MIXING, defaults | this pull request | 26 of 26 | 24 of 26 |
 | MULTISECANT_MIXING, values of the paper | the current CP2K master | 3 of 26 | 0 of 26 |
-| MULTISECANT_MIXING, values of the paper | this pull request | 26 of 26 | 18 of 26 |
-| MULTISECANT_MIXING, R_FACTOR 0.05, MAX_STEP 0.1 (old defaults) | this pull request | 24 of 26 | 9 of 26 |
+| MULTISECANT_MIXING, values of the paper | this pull request | 26 of 26 | 24 of 26 |
+| MULTISECANT_MIXING, R_FACTOR 0.05, MAX_STEP 0.1 (old defaults) | this pull request | 26 of 26 | 10 of 26 |
 
 ### BROYDEN_MIXING (control)
 
@@ -54,37 +54,37 @@ Every cell: SCF steps, then the energy difference to the reference in Ha. **Bold
 
 | system | reference energy (Ha) | the current CP2K master, 1 rank | the current CP2K master, 2 ranks | this pull request, 1 rank | this pull request, 2 ranks |
 |---|---|---|---|---|---|
-| h2o | -17.21964064 | **not converged (100 steps)** | **not converged (100 steps)** | 27, +8.6e-08 | 27, +8.6e-08 |
-| n2 | -19.89387285 | **not converged (100 steps)** | **not converged (100 steps)** | 23, -9.3e-07 | 23, -9.3e-07 |
-| water_box_8 | -137.73199302 | **not converged (100 steps)** | **not converged (100 steps)** | **29, +1.8e-06** | **29, +1.8e-06** |
-| si8 | -31.46770046 | **not converged (100 steps)** | **not converged (100 steps)** | 10, +2.3e-07 | 10, +2.3e-07 |
-| si8_gamma | -31.11614896 | **not converged (100 steps)** | **not converged (100 steps)** | 11, +3.8e-07 | 11, +3.8e-07 |
-| mgo8 | -317.73719433 | **not converged (100 steps)** | **not converged (100 steps)** | 13, -4.3e-07 | 13, -4.3e-07 |
-| al4 | -8.28069890 | **not converged (100 steps)** | **not converged (100 steps)** | **8, -1.3e-06** | **8, -1.3e-06** |
-| cu4 | -192.49645838 | **not converged (100 steps)** | **not converged (100 steps)** | 13, +4.7e-07 | 13, +4.7e-07 |
-| graphene | -11.39201559 | **not converged (100 steps)** | **not converged (100 steps)** | 15, -2.5e-07 | 15, -2.5e-07 |
-| o2_triplet | -31.92799292 | **46, -1.7e+07** | **aborts (40 steps)** | **24, +1.3e-06** | **24, +1.3e-06** |
-| h2o_uks_singlet | -17.21964064 | **not converged (100 steps)** | **not converged (100 steps)** | **25, -1.7e-06** | **25, -1.7e-06** |
+| h2o | -17.21964064 | **not converged (100 steps)** | **not converged (100 steps)** | 20, +7.2e-07 | 20, +7.2e-07 |
+| n2 | -19.89387285 | **not converged (100 steps)** | **not converged (100 steps)** | 25, +7.0e-08 | 25, +7.0e-08 |
+| water_box_8 | -137.73199302 | **not converged (100 steps)** | **not converged (100 steps)** | **28, +2.0e-06** | **28, +2.0e-06** |
+| si8 | -31.46770046 | **not converged (100 steps)** | **not converged (100 steps)** | 10, -2.1e-07 | 10, -2.1e-07 |
+| si8_gamma | -31.11614896 | **not converged (100 steps)** | **not converged (100 steps)** | 11, +3.3e-07 | 11, +3.3e-07 |
+| mgo8 | -317.73719433 | **not converged (100 steps)** | **not converged (100 steps)** | 13, -8.0e-07 | 13, -8.0e-07 |
+| al4 | -8.28069890 | **not converged (100 steps)** | **not converged (100 steps)** | 8, +2.5e-07 | 8, +2.5e-07 |
+| cu4 | -192.49645838 | **not converged (100 steps)** | **not converged (100 steps)** | 13, +3.8e-07 | 13, +3.8e-07 |
+| graphene | -11.39201559 | **not converged (100 steps)** | **not converged (100 steps)** | 15, +2.5e-08 | 15, +2.5e-08 |
+| o2_triplet | -31.92799292 | **46, -1.7e+07** | **aborts (40 steps)** | 23, +3.8e-07 | 23, +3.8e-07 |
+| h2o_uks_singlet | -17.21964064 | **not converged (100 steps)** | **not converged (100 steps)** | 20, +7.2e-07 | 20, +7.2e-07 |
 | fe2_bcc | -247.13559148 | **aborts (50 steps)** | **aborts (53 steps)** | 23, +1.5e-07 | 23, +1.5e-07 |
-| al4_uks | -8.26425277 | **15, -4.4e-05** | **15, -4.4e-05** | 8, -8.8e-07 | 8, -8.8e-07 |
+| al4_uks | -8.26425277 | **15, -4.4e-05** | **15, -4.4e-05** | 8, +4.3e-07 | 8, +4.3e-07 |
 
 ### MULTISECANT_MIXING, R_FACTOR 0.05, MAX_STEP 0.1 (old defaults)
 
 | system | reference energy (Ha) | this pull request, 1 rank | this pull request, 2 ranks |
 |---|---|---|---|
-| h2o | -17.21964064 | **80, -2.3e-06** | **72, -1.7e-06** |
-| n2 | -19.89387285 | **not converged (100 steps)** | **67, -3.2e-05** |
-| water_box_8 | -137.73199302 | **not converged (100 steps)** | **79, -1.4e-05** |
-| si8 | -31.46770046 | 11, +5.4e-07 | 11, +5.4e-07 |
-| si8_gamma | -31.11614896 | 11, +7.8e-07 | 11, +7.8e-07 |
-| mgo8 | -317.73719433 | **11, -1.0e-03** | **11, -1.0e-03** |
-| al4 | -8.28069890 | 9, -6.7e-07 | 9, -6.7e-07 |
+| h2o | -17.21964064 | **71, +1.5e-06** | **75, +4.8e-06** |
+| n2 | -19.89387285 | **45, -1.4e-05** | **45, -1.4e-05** |
+| water_box_8 | -137.73199302 | 70, +8.2e-08 | 70, +2.4e-07 |
+| si8 | -31.46770046 | 11, +4.9e-07 | 11, +4.9e-07 |
+| si8_gamma | -31.11614896 | 11, +7.4e-07 | 11, +7.4e-07 |
+| mgo8 | -317.73719433 | **36, +2.9e-05** | **36, +2.9e-05** |
+| al4 | -8.28069890 | 8, -6.9e-07 | 8, -6.9e-07 |
 | cu4 | -192.49645838 | **13, +9.8e-06** | **13, +9.8e-06** |
-| graphene | -11.39201559 | **8, +5.7e-04** | **8, +5.7e-04** |
-| o2_triplet | -31.92799292 | **75, +4.3e-05** | **74, +3.4e-05** |
-| h2o_uks_singlet | -17.21964064 | **70, -4.8e-06** | 63, +2.8e-07 |
-| fe2_bcc | -247.13559148 | **73, +6.3e-05** | **75, +6.5e-05** |
-| al4_uks | -8.26425277 | 8, -9.1e-07 | 8, -9.1e-07 |
+| graphene | -11.39201559 | **36, +6.3e-06** | **36, +6.3e-06** |
+| o2_triplet | -31.92799292 | **43, +9.5e-06** | **43, +9.6e-06** |
+| h2o_uks_singlet | -17.21964064 | **54, -8.7e-06** | **54, -7.1e-06** |
+| fe2_bcc | -247.13559148 | **87, +4.0e-05** | **48, -9.7e-06** |
+| al4_uks | -8.26425277 | 8, -4.8e-07 | 8, -4.8e-07 |
 
 ## Second set
 

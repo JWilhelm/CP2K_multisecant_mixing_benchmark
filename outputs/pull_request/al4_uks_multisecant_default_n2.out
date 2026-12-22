@@ -18,10 +18,10 @@
  DBCSR| Split modifier for TAS multiplication algorithm                  1.0E+00 (U)
 
 
-  **** **** ******  **  PROGRAM STARTED AT               2026-12-22 19:03:32.474
+  **** **** ******  **  PROGRAM STARTED AT               2026-12-22 21:23:08.893
  ***** ** ***  *** **   PROGRAM STARTED ON                                node01
  **    ****   ******    PROGRAM STARTED BY                              user
- ***** **    ** ** **   PROGRAM PROCESS ID                               2657233
+ ***** **    ** ** **   PROGRAM PROCESS ID                                854109
   **** **  *******  **  PROGRAM STARTED IN /scratch/...
 
  CP2K| version string:                 CP2K version 2026.2 (Development Version)
@@ -29,7 +29,7 @@
  CP2K| cp2kflags: omp libint fftw3 libxc libxc_gpu parallel scalapack spglib ope
  CP2K|            nblas libwignernj
  CP2K| is freely available from                            https://www.cp2k.org/
- CP2K| Program compiled at                                   2026-12-22 18:58:23
+ CP2K| Program compiled at                                   2026-12-22 21:05:21
  CP2K| Program compiled on                                                node01
  CP2K| Program compiled with                                  GCC version 14.3.0
  CP2K| Program compiled for                                               x86_64
@@ -67,12 +67,12 @@
  MEMORY| system memory details [Kb]
  MEMORY|                        rank 0           min           max       average
  MEMORY| MemTotal            526933628     526933628     526933628     526933628
- MEMORY| MemFree             205411084     205411084     205411084     205411084
- MEMORY| Buffers                   572           572           572           572
- MEMORY| Cached               61301272      61301272      61301272      61301272
- MEMORY| Slab                 35415636      35415620      35415636      35415628
- MEMORY| SReclaimable         29450300      29450300      29450300      29450300
- MEMORY| MemLikelyFree       286120160     286120160     286120160     286120160
+ MEMORY| MemFree             247276660     247276660     247276660     247276660
+ MEMORY| Buffers                   580           580           580           580
+ MEMORY| Cached               78456080      78456080      78456080      78456080
+ MEMORY| Slab                 40394268      40394268      40394268      40394268
+ MEMORY| SReclaimable         34367064      34367064      34367064      34367064
+ MEMORY| MemLikelyFree       350052420     350052420     350052420     350052420
 
  GLOBAL| FFT backend in use                                                 FFTW
  GLOBAL| FFTW guru interface                                                   T
@@ -238,12 +238,12 @@
  -------------------------------------------------------------------------------
  ROUTINE                          CALLS           SELF TIME          TOTAL TIME
                                           AVERAGE   MAXIMUM   AVERAGE   MAXIMUM
- library                            594     0.000     0.000     0.060     0.067
- 2d_local                           289     0.000     0.000     0.035     0.036
- 1d_local                           289     0.000     0.000     0.024     0.029
- 1d_l_fw_o_45_1013                   83     0.011     0.021     0.011     0.021
- 2d_l_bw_o_45_45_23                 104     0.010     0.021     0.010     0.021
- 2d_l_fw_o_45_45_23                  83     0.007     0.014     0.007     0.014
+ library                            594     0.000     0.000     0.065     0.073
+ 2d_local                           289     0.000     0.000     0.036     0.037
+ 1d_local                           289     0.000     0.000     0.027     0.034
+ 1d_l_fw_o_45_1013                   83     0.013     0.026     0.013     0.026
+ 2d_l_bw_o_45_45_23                 104     0.011     0.021     0.011     0.021
+ 2d_l_fw_o_45_45_23                  83     0.007     0.015     0.007     0.015
  1d_l_bw_o_45_1013                  104     0.004     0.008     0.004     0.008
  register_2d_local                    8     0.000     0.000     0.001     0.001
  register_2d_l_fw_o_45_45_23          1     0.000     0.000     0.000     0.000
@@ -251,24 +251,24 @@
  2d_l_fw_o_25_25_13                  18     0.000     0.000     0.000     0.000
  register_2d_l_bw_o_45_45_23          1     0.000     0.000     0.000     0.000
  register_2d_l_fw_o_25_25_13          1     0.000     0.000     0.000     0.000
+ 1d_l_bw_o_25_313                    16     0.000     0.000     0.000     0.000
  1d_l_fw_o_25_313                    18     0.000     0.000     0.000     0.000
  register_2d_l_fw_o_15_15_8           1     0.000     0.000     0.000     0.000
- 1d_l_bw_o_25_313                    16     0.000     0.000     0.000     0.000
  register_2d_l_fw_o_9_9_5             1     0.000     0.000     0.000     0.000
  2d_l_bw_o_15_15_8                   16     0.000     0.000     0.000     0.000
  register_1d_local                    8     0.000     0.000     0.000     0.000
  2d_l_fw_o_15_15_8                   18     0.000     0.000     0.000     0.000
- 1d_l_fw_o_15_113                    18     0.000     0.000     0.000     0.000
  2d_l_fw_o_9_9_5                     18     0.000     0.000     0.000     0.000
+ 1d_l_fw_o_15_113                    18     0.000     0.000     0.000     0.000
  1d_l_bw_o_15_113                    16     0.000     0.000     0.000     0.000
+ 2d_l_bw_o_9_9_5                     16     0.000     0.000     0.000     0.000
  register_2d_l_bw_o_15_15_8           1     0.000     0.000     0.000     0.000
  register_2d_l_bw_o_25_25_13          1     0.000     0.000     0.000     0.000
- 2d_l_bw_o_9_9_5                     16     0.000     0.000     0.000     0.000
  register_2d_l_bw_o_9_9_5             1     0.000     0.000     0.000     0.000
  register_1d_l_fw_o_45_1013           1     0.000     0.000     0.000     0.000
+ 1d_l_bw_o_9_41                      16     0.000     0.000     0.000     0.000
  register_1d_l_bw_o_45_1013           1     0.000     0.000     0.000     0.000
  1d_l_fw_o_9_41                      18     0.000     0.000     0.000     0.000
- 1d_l_bw_o_9_41                      16     0.000     0.000     0.000     0.000
  register_1d_l_fw_o_25_313            1     0.000     0.000     0.000     0.000
  register_1d_l_fw_o_9_41              1     0.000     0.000     0.000     0.000
  register_1d_l_fw_o_15_113            1     0.000     0.000     0.000     0.000
@@ -401,40 +401,38 @@
  -------------------------------------------------------------------------------
  SUBROUTINE                       CALLS  ASD         SELF TIME        TOTAL TIME
                                 MAXIMUM       AVERAGE  MAXIMUM  AVERAGE  MAXIMUM
- CP2K                                 1  1.0    0.003    0.004    3.267    3.267
- qs_energies                          1  2.0    0.001    0.001    3.241    3.241
- scf_env_do_scf                       1  3.0    0.000    0.000    2.994    2.994
- scf_env_do_scf_inner_loop            8  4.0    0.002    0.002    2.994    2.994
- qs_ks_update_qs_env                  8  5.0    0.000    0.000    1.592    1.592
- rebuild_ks_matrix                    8  6.0    0.000    0.000    1.559    1.559
- qs_ks_build_kohn_sham_matrix         8  7.0    0.003    0.003    1.559    1.559
- sum_up_and_integrate                 8  8.0    0.000    0.000    1.396    1.396
- integrate_v_rspace                  16  9.0    0.000    0.000    1.395    1.395
- qs_rho_update_rho_low                9  5.0    0.000    0.000    1.350    1.350
- calculate_rho_elec                  18  6.0    0.002    0.002    1.350    1.350
- grid_integrate_task_list            16 10.0    1.333    1.335    1.333    1.335
- grid_collocate_task_list            18  7.0    1.289    1.293    1.289    1.293
+ CP2K                                 1  1.0    0.004    0.005    3.386    3.387
+ qs_energies                          1  2.0    0.001    0.001    3.346    3.346
+ scf_env_do_scf                       1  3.0    0.000    0.000    3.094    3.095
+ scf_env_do_scf_inner_loop            8  4.0    0.002    0.002    3.094    3.094
+ qs_ks_update_qs_env                  8  5.0    0.000    0.000    1.646    1.651
+ rebuild_ks_matrix                    8  6.0    0.000    0.000    1.604    1.609
+ qs_ks_build_kohn_sham_matrix         8  7.0    0.004    0.004    1.604    1.609
+ sum_up_and_integrate                 8  8.0    0.000    0.000    1.423    1.428
+ integrate_v_rspace                  16  9.0    0.000    0.000    1.422    1.427
+ grid_integrate_task_list            16 10.0    1.359    1.368    1.359    1.368
+ qs_rho_update_rho_low                9  5.0    0.000    0.000    1.362    1.362
+ calculate_rho_elec                  18  6.0    0.002    0.002    1.361    1.362
+ grid_collocate_task_list            18  7.0    1.300    1.303    1.300    1.303
  init_scf_run                         1  3.0    0.000    0.000    0.163    0.163
  scf_env_initial_rho_setup            1  4.0    0.000    0.000    0.163    0.163
- qs_vxc_create                        8  8.0    0.000    0.000    0.140    0.140
- xc_vxc_pw_create                     8  9.0    0.003    0.003    0.140    0.140
- fft_wrap_pw1pw2                    289  9.7    0.001    0.001    0.124    0.125
- fft_wrap_pw1pw2_150                187 10.9    0.002    0.002    0.115    0.119
- fft3d_ps                           289 11.7    0.070    0.077    0.109    0.110
- qs_scf_new_mos_kp                    8  5.0    0.000    0.000    0.098    0.098
- do_general_diag_kp                   8  6.0    0.000    0.001    0.098    0.098
- xc_rho_set_and_dset_create           8 10.0    0.006    0.006    0.094    0.095
- gspace_mixing                        7  5.0    0.002    0.002    0.071    0.071
- qs_energies_init_hamiltonians        1  3.0    0.000    0.000    0.070    0.070
- xc_functional_eval                   8 11.0    0.000    0.000    0.064    0.066
- pbe_lsd_eval                         8 12.0    0.064    0.066    0.064    0.066
+ qs_vxc_create                        8  8.0    0.000    0.000    0.153    0.153
+ xc_vxc_pw_create                     8  9.0    0.003    0.004    0.152    0.153
+ fft_wrap_pw1pw2                    289  9.7    0.001    0.001    0.145    0.151
+ fft_wrap_pw1pw2_150                187 10.9    0.003    0.003    0.134    0.143
+ fft3d_ps                           289 11.7    0.077    0.083    0.127    0.134
+ qs_scf_new_mos_kp                    8  5.0    0.000    0.000    0.121    0.126
+ do_general_diag_kp                   8  6.0    0.001    0.001    0.121    0.126
+ xc_rho_set_and_dset_create           8 10.0    0.007    0.007    0.102    0.103
+ gspace_mixing                        7  5.0    0.002    0.002    0.077    0.077
+ qs_energies_init_hamiltonians        1  3.0    0.000    0.000    0.074    0.074
  -------------------------------------------------------------------------------
 
  The number of warnings for this run is : 0
  
  -------------------------------------------------------------------------------
-  **** **** ******  **  PROGRAM ENDED AT                 2026-12-22 19:03:42.818
+  **** **** ******  **  PROGRAM ENDED AT                 2026-12-22 21:23:19.449
  ***** ** ***  *** **   PROGRAM RAN ON                                    node01
  **    ****   ******    PROGRAM RAN BY                                  user
- ***** **    ** ** **   PROGRAM PROCESS ID                               2657233
+ ***** **    ** ** **   PROGRAM PROCESS ID                                854109
   **** **  *******  **  PROGRAM STOPPED IN /scratch/...

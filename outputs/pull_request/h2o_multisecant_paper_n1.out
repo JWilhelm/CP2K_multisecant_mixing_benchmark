@@ -18,10 +18,10 @@
  DBCSR| Split modifier for TAS multiplication algorithm                  1.0E+00 (U)
 
 
-  **** **** ******  **  PROGRAM STARTED AT               2026-12-22 17:57:15.655
+  **** **** ******  **  PROGRAM STARTED AT               2026-12-22 21:13:47.740
  ***** ** ***  *** **   PROGRAM STARTED ON                                node01
  **    ****   ******    PROGRAM STARTED BY                              user
- ***** **    ** ** **   PROGRAM PROCESS ID                               3700507
+ ***** **    ** ** **   PROGRAM PROCESS ID                                764466
   **** **  *******  **  PROGRAM STARTED IN /scratch/...
 
  CP2K| version string:                 CP2K version 2026.2 (Development Version)
@@ -29,7 +29,7 @@
  CP2K| cp2kflags: omp libint fftw3 libxc libxc_gpu parallel scalapack spglib ope
  CP2K|            nblas libwignernj
  CP2K| is freely available from                            https://www.cp2k.org/
- CP2K| Program compiled at                                   2026-12-22 17:54:57
+ CP2K| Program compiled at                                   2026-12-22 21:05:21
  CP2K| Program compiled on                                                node01
  CP2K| Program compiled with                                  GCC version 14.3.0
  CP2K| Program compiled for                                               x86_64
@@ -67,12 +67,12 @@
  MEMORY| system memory details [Kb]
  MEMORY|                        rank 0           min           max       average
  MEMORY| MemTotal            526933628     526933628     526933628     526933628
- MEMORY| MemFree             133066544     133066544     133066544     133066544
- MEMORY| Buffers                   564           564           564           564
- MEMORY| Cached               57532404      57532404      57532404      57532404
- MEMORY| Slab                 35416392      35416392      35416392      35416392
- MEMORY| SReclaimable         29465116      29465116      29465116      29465116
- MEMORY| MemLikelyFree       209868532     209868532     209868532     209868532
+ MEMORY| MemFree             248057512     248057512     248057512     248057512
+ MEMORY| Buffers                   580           580           580           580
+ MEMORY| Cached               77955428      77955428      77955428      77955428
+ MEMORY| Slab                 40416792      40416792      40416792      40416792
+ MEMORY| SReclaimable         34385576      34385576      34385576      34385576
+ MEMORY| MemLikelyFree       350362112     350362112     350362112     350362112
 
  GLOBAL| FFT backend in use                                                 FFTW
  GLOBAL| FFTW guru interface                                                   T
@@ -150,34 +150,27 @@
   Step     Update method      Time    Convergence         Total energy    Change
   ------------------------------------------------------------------------------
      1 NoMix/Diag. 0.40E+00    0.2     0.68531855       -16.9635532028 -1.70E+01
-     2 MSec./Diag. 0.40E+00    0.2     0.28441324       -15.9741211513  9.89E-01
-     3 MSec./Diag. 0.40E+00    0.3     0.00009979       -17.5444847563 -1.57E+00
-     4 MSec./Diag. 0.40E+00    0.3     0.04331244       -17.2393052191  3.05E-01
-     5 MSec./Diag. 0.40E+00    0.3     0.04561148       -16.9903808564  2.49E-01
-     6 MSec./Diag. 0.40E+00    0.3     0.00710099       -17.2014852083 -2.11E-01
-     7 MSec./Diag. 0.40E+00    0.3     0.00810426       -17.1735045332  2.80E-02
-     8 MSec./Diag. 0.40E+00    0.3     0.00013730       -17.2170154147 -4.35E-02
-     9 MSec./Diag. 0.40E+00    0.4     0.00132890       -17.2170907614 -7.53E-05
-    10 MSec./Diag. 0.40E+00    0.4     0.00015085       -17.2224907535 -5.40E-03
-    11 MSec./Diag. 0.40E+00    0.5     0.00049824       -17.2205279049  1.96E-03
-    12 MSec./Diag. 0.40E+00    0.5     0.00003999       -17.2194809949  1.05E-03
-    13 MSec./Diag. 0.40E+00    0.4     0.00007233       -17.2200439920 -5.63E-04
-    14 MSec./Diag. 0.40E+00    0.3     0.00004276       -17.2198431715  2.01E-04
-    15 MSec./Diag. 0.40E+00    0.4     0.00000500       -17.2195936815  2.49E-04
-    16 MSec./Diag. 0.40E+00    0.4     0.00002024       -17.2195661780  2.75E-05
-    17 MSec./Diag. 0.40E+00    0.4     0.00000240       -17.2196511218 -8.49E-05
-    18 MSec./Diag. 0.40E+00    0.3     0.00000274       -17.2196559885 -4.87E-06
-    19 MSec./Diag. 0.40E+00    0.4     0.00000120       -17.2196412880  1.47E-05
-    20 MSec./Diag. 0.40E+00    0.4     0.00000139       -17.2196407774  5.11E-07
-    21 MSec./Diag. 0.40E+00    0.4     0.00000223       -17.2196347887  5.99E-06
-    22 MSec./Diag. 0.40E+00    0.3     0.00000070       -17.2196348953 -1.07E-07
-    23 MSec./Diag. 0.40E+00    0.3     0.00000359       -17.2196390660 -4.17E-06
-    24 MSec./Diag. 0.40E+00    0.4     0.00000312       -17.2196481019 -9.04E-06
-    25 MSec./Diag. 0.40E+00    0.4     0.00000020       -17.2196423128  5.79E-06
-    26 MSec./Diag. 0.40E+00    0.4     0.00000014       -17.2196414075  9.05E-07
-    27 MSec./Diag. 0.40E+00    0.4     0.00000008       -17.2196405545  8.53E-07
+     2 MSec./Diag. 0.40E+00    0.3     0.28441324       -15.9741211513  9.89E-01
+     3 MSec./Diag. 0.40E+00    0.3     0.00075538       -17.5383940029 -1.56E+00
+     4 MSec./Diag. 0.40E+00    0.3     0.02823247       -17.2207884970  3.18E-01
+     5 MSec./Diag. 0.40E+00    0.3     0.00080083       -17.1951059415  2.57E-02
+     6 MSec./Diag. 0.40E+00    0.3     0.00295844       -17.2014721985 -6.37E-03
+     7 MSec./Diag. 0.40E+00    0.4     0.00081326       -17.2131585571 -1.17E-02
+     8 MSec./Diag. 0.40E+00    0.5     0.00060833       -17.2183413306 -5.18E-03
+     9 MSec./Diag. 0.40E+00    0.5     0.00087243       -17.2176292558  7.12E-04
+    10 MSec./Diag. 0.40E+00    0.5     0.00036532       -17.2202564119 -2.63E-03
+    11 MSec./Diag. 0.40E+00    0.5     0.00014833       -17.2197893919  4.67E-04
+    12 MSec./Diag. 0.40E+00    0.5     0.00014619       -17.2197928213 -3.43E-06
+    13 MSec./Diag. 0.40E+00    0.5     0.00014708       -17.2204489659 -6.56E-04
+    14 MSec./Diag. 0.40E+00    0.5     0.00000611       -17.2197012725  7.48E-04
+    15 MSec./Diag. 0.40E+00    0.5     0.00001633       -17.2196396371  6.16E-05
+    16 MSec./Diag. 0.40E+00    0.5     0.00000105       -17.2196437450 -4.11E-06
+    17 MSec./Diag. 0.40E+00    0.5     0.00000293       -17.2196526823 -8.94E-06
+    18 MSec./Diag. 0.40E+00    0.5     0.00000026       -17.2196406399  1.20E-05
+    19 MSec./Diag. 0.40E+00    0.5     0.00000084       -17.2196393624  1.28E-06
+    20 MSec./Diag. 0.40E+00    0.5     0.00000007       -17.2196399227 -5.60E-07
 
-  *** SCF run converged in    27 steps ***
+  *** SCF run converged in    20 steps ***
 
 
   Electronic density on regular grids:         -7.9999999799        0.0000000201
@@ -187,13 +180,13 @@
 
   Overlap energy of the core charge distribution:               0.00000006809832
   Self energy of the core charge distribution:                -44.34715499673765
-  Core Hamiltonian energy:                                     12.91891566523440
-  Hartree energy:                                              18.44083285036672
-  Exchange-correlation energy:                                 -4.23223414146821
+  Core Hamiltonian energy:                                     12.91891686523610
+  Hartree energy:                                              18.44083201044435
+  Exchange-correlation energy:                                 -4.23223386970256
 
-  Total energy:                                               -17.21964055450641
+  Total energy:                                               -17.21963992266144
 
- ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -17.219640554506409
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -17.219639922661443
 
  -------------------------------------------------------------------------------
  -                                                                             -
@@ -201,21 +194,21 @@
  -                                                                             -
  -------------------------------------------------------------------------------
  COUNTER                                    TOTAL       BLAS       SMM       ACC
- flops    13 x     5 x     4                14040       0.0%    100.0%      0.0%     
- flops     5 x    13 x     4                14040       0.0%    100.0%      0.0%     
- flops     5 x     5 x     4                16200       0.0%    100.0%      0.0%     
- flops    13 x    13 x     4                36504       0.0%    100.0%      0.0%     
+ flops    13 x     5 x     4                10400       0.0%    100.0%      0.0%     
+ flops     5 x    13 x     4                10400       0.0%    100.0%      0.0%     
+ flops     5 x     5 x     4                12000       0.0%    100.0%      0.0%     
+ flops    13 x    13 x     4                27040       0.0%    100.0%      0.0%     
  flops inhomo. stacks                           0       0.0%      0.0%      0.0%
- flops total                        80.784000E+03       0.0%    100.0%      0.0%
- flops max/rank                     80.784000E+03       0.0%    100.0%      0.0%
+ flops total                        59.840000E+03       0.0%    100.0%      0.0%
+ flops max/rank                     59.840000E+03       0.0%    100.0%      0.0%
  matmuls inhomo. stacks                         0       0.0%      0.0%      0.0%
- matmuls total                                162       0.0%    100.0%      0.0%
- number of processed stacks                   108       0.0%    100.0%      0.0%
+ matmuls total                                120       0.0%    100.0%      0.0%
+ number of processed stacks                    80       0.0%    100.0%      0.0%
  average stack size                                     0.0       1.5       0.0
- marketing flops                   114.264000E+03
+ marketing flops                    84.640000E+03
  -------------------------------------------------------------------------------
- # multiplications                             27
- max memory usage/rank               1.886384E+09
+ # multiplications                             20
+ max memory usage/rank               1.873633E+09
  # max total images/rank                        1
  # max 3D layers                                1
  # MPI messages exchanged                       0
@@ -226,10 +219,10 @@
  -------------------------------------------------------------------------------
  ROUTINE             CALLS      AVE VOLUME [Bytes]
  MP_Bcast                5                     12.
- MP_Allreduce          162                     11.
- MP_Alltoall           243                    370.
- MP_ISend              108                     60.
- MP_IRecv              108                     60.
+ MP_Allreduce          127                     11.
+ MP_Alltoall           180                    370.
+ MP_ISend               80                     60.
+ MP_IRecv               80                     60.
  -------------------------------------------------------------------------------
 
  -------------------------------------------------------------------------------
@@ -238,13 +231,13 @@
  -                                                                             -
  -------------------------------------------------------------------------------
  LP    KERNEL             BACKEND                              COUNT     PERCENT
- 2     collocate ortho    CPU                                   6356      29.93%
- 2     integrate ortho    CPU                                   6129      28.87%
- 3     collocate ortho    CPU                                   3248      15.30%
- 3     integrate ortho    CPU                                   3132      14.75%
- 4     collocate ortho    CPU                                   1204       5.67%
- 4     integrate ortho    CPU                                   1161       5.47%
- 0     collocate general  CPU                                      3       0.01%
+ 2     collocate ortho    CPU                                   4767      30.12%
+ 2     integrate ortho    CPU                                   4540      28.68%
+ 3     collocate ortho    CPU                                   2436      15.39%
+ 3     integrate ortho    CPU                                   2320      14.66%
+ 4     collocate ortho    CPU                                    903       5.70%
+ 4     integrate ortho    CPU                                    860       5.43%
+ 0     collocate general  CPU                                      3       0.02%
  -------------------------------------------------------------------------------
  -------------------------------------------------------------------------------
  -                                                                             -
@@ -253,29 +246,29 @@
  -------------------------------------------------------------------------------
  ROUTINE                          CALLS           SELF TIME          TOTAL TIME
                                           AVERAGE   MAXIMUM   AVERAGE   MAXIMUM
- library                            507     0.000     0.000     2.460     2.460
- 3d_local                           491     0.001     0.001     2.449     2.449
- 3d_l_bw_i_90_90_90                 189     1.375     1.375     1.375     1.375
- 3d_l_fw_i_90_90_90                 137     0.998     0.998     0.998     0.998
- 3d_l_bw_i_54_54_54                  27     0.033     0.033     0.033     0.033
- 3d_l_fw_i_54_54_54                  28     0.032     0.032     0.032     0.032
- register_3d_local                   16     0.000     0.000     0.011     0.011
- 3d_l_fw_i_27_27_27                  28     0.003     0.003     0.003     0.003
- 3d_l_bw_i_27_27_27                  27     0.003     0.003     0.003     0.003
+ library                            381     0.000     0.000     2.348     2.348
+ 3d_local                           365     0.001     0.001     2.336     2.336
+ 3d_l_bw_i_90_90_90                 140     1.311     1.311     1.311     1.311
+ 3d_l_fw_i_90_90_90                 102     0.958     0.958     0.958     0.958
+ 3d_l_bw_i_54_54_54                  20     0.031     0.031     0.031     0.031
+ 3d_l_fw_i_54_54_54                  21     0.029     0.029     0.029     0.029
+ register_3d_local                   16     0.000     0.000     0.012     0.012
+ 3d_l_fw_i_27_27_27                  21     0.003     0.003     0.003     0.003
+ 3d_l_bw_i_27_27_27                  20     0.003     0.003     0.003     0.003
  register_3d_l_bw_i_18_18_18          1     0.002     0.002     0.002     0.002
  register_3d_l_fw_i_18_18_18          1     0.002     0.002     0.002     0.002
  register_3d_l_bw_i_27_27_27          1     0.001     0.001     0.001     0.001
  register_3d_l_fw_i_27_27_27          1     0.001     0.001     0.001     0.001
  register_3d_l_fw_i_90_90_90          1     0.001     0.001     0.001     0.001
- 3d_l_fw_i_18_18_18                  28     0.001     0.001     0.001     0.001
- 3d_l_bw_i_18_18_18                  27     0.001     0.001     0.001     0.001
  register_3d_l_fw_i_54_54_54          1     0.001     0.001     0.001     0.001
  register_3d_l_bw_i_90_90_90          1     0.001     0.001     0.001     0.001
  register_3d_l_bw_i_54_54_54          1     0.001     0.001     0.001     0.001
+ 3d_l_bw_i_18_18_18                  20     0.001     0.001     0.001     0.001
+ 3d_l_fw_i_18_18_18                  21     0.001     0.001     0.001     0.001
  register_3d_l_fw_o_90_90_90          1     0.000     0.000     0.000     0.000
  register_3d_l_bw_o_90_90_90          1     0.000     0.000     0.000     0.000
- register_3d_l_bw_o_18_18_18          1     0.000     0.000     0.000     0.000
  register_3d_l_fw_o_54_54_54          1     0.000     0.000     0.000     0.000
+ register_3d_l_bw_o_18_18_18          1     0.000     0.000     0.000     0.000
  register_3d_l_bw_o_54_54_54          1     0.000     0.000     0.000     0.000
  register_3d_l_fw_o_18_18_18          1     0.000     0.000     0.000     0.000
  register_3d_l_bw_o_27_27_27          1     0.000     0.000     0.000     0.000
@@ -291,7 +284,7 @@
  Host                                                  6           7           7
  -------------------------------------------------------------------------------
 
- MEMORY| Estimated peak process memory [MiB]                                1057
+ MEMORY| Estimated peak process memory [MiB]                                1043
 
  -------------------------------------------------------------------------------
  -                                                                             -
@@ -301,10 +294,10 @@
 
  ROUTINE             CALLS      AVE VOLUME [Bytes]
  MP_Group                5
- MP_Bcast               27                      4.
- MP_Allreduce          268                     63.
- MP_Sync                31
- MP_Alltoall            32                   7936.
+ MP_Bcast               20                      4.
+ MP_Allreduce          205                     56.
+ MP_Sync                24
+ MP_Alltoall            25                   7788.
  -------------------------------------------------------------------------------
 
 
@@ -396,39 +389,39 @@
  -------------------------------------------------------------------------------
  SUBROUTINE                       CALLS  ASD         SELF TIME        TOTAL TIME
                                 MAXIMUM       AVERAGE  MAXIMUM  AVERAGE  MAXIMUM
- CP2K                                 1  1.0    0.003    0.003    9.490    9.490
- qs_energies                          1  2.0    0.000    0.000    9.386    9.386
- scf_env_do_scf                       1  3.0    0.000    0.000    9.294    9.294
- scf_env_do_scf_inner_loop           27  4.0    0.002    0.002    9.294    9.294
- qs_ks_update_qs_env                 27  5.0    0.000    0.000    4.394    4.394
- rebuild_ks_matrix                   27  6.0    0.000    0.000    4.392    4.392
- qs_ks_build_kohn_sham_matrix        27  7.0    0.004    0.004    4.392    4.392
- gspace_mixing                       26  5.0    0.045    0.045    4.123    4.123
- multisecant_mixing                  26  6.0    3.839    3.839    3.841    3.841
- qs_vxc_create                       27  8.0    0.000    0.000    3.506    3.506
- xc_vxc_pw_create                    27  9.0    0.060    0.060    3.506    3.506
- fft_wrap_pw1pw2                    491  9.7    0.004    0.004    3.166    3.166
- fft_wrap_pw1pw2_150                326 10.8    0.002    0.002    3.055    3.055
- fft3d_s                            491 11.7    2.450    2.450    2.450    2.450
- xc_rho_set_and_dset_create          27 10.0    0.191    0.191    2.218    2.218
- xc_functional_eval                  27 11.0    0.000    0.000    1.206    1.206
- pbe_lda_eval                        27 12.0    1.206    1.206    1.206    1.206
- xc_pw_divergence                    27 10.0    0.116    0.116    1.199    1.199
- qs_rho_update_rho_low               28  5.0    0.000    0.000    0.792    0.792
- calculate_rho_elec                  28  6.0    0.037    0.037    0.791    0.791
- density_rs2pw                       28  7.0    0.001    0.001    0.645    0.645
- sum_up_and_integrate                27  8.0    0.000    0.000    0.494    0.494
- integrate_v_rspace                  27  9.0    0.001    0.001    0.479    0.479
- potential_pw2rs                     27 10.0    0.002    0.002    0.343    0.343
- pw_gather_s                        221 11.5    0.304    0.304    0.304    0.304
- pw_scatter_s                       270 11.9    0.238    0.238    0.238    0.238
+ CP2K                                 1  1.0    0.005    0.005    9.121    9.121
+ qs_energies                          1  2.0    0.000    0.000    8.974    8.974
+ scf_env_do_scf                       1  3.0    0.000    0.000    8.868    8.868
+ scf_env_do_scf_inner_loop           20  4.0    0.015    0.015    8.868    8.868
+ qs_ks_update_qs_env                 20  5.0    0.000    0.000    4.223    4.223
+ rebuild_ks_matrix                   20  6.0    0.000    0.000    4.222    4.222
+ qs_ks_build_kohn_sham_matrix        20  7.0    0.003    0.003    4.222    4.222
+ gspace_mixing                       19  5.0    0.035    0.035    3.853    3.853
+ multisecant_mixing                  19  6.0    3.588    3.588    3.589    3.589
+ qs_vxc_create                       20  8.0    0.000    0.000    3.309    3.309
+ xc_vxc_pw_create                    20  9.0    0.052    0.052    3.309    3.309
+ fft_wrap_pw1pw2                    365  9.7    0.003    0.003    3.262    3.262
+ fft_wrap_pw1pw2_150                242 10.8    0.002    0.002    3.157    3.157
+ fft3d_s                            365 11.7    2.338    2.338    2.338    2.338
+ xc_rho_set_and_dset_create          20 10.0    0.222    0.222    1.951    1.951
+ xc_pw_divergence                    20 10.0    0.144    0.144    1.275    1.275
+ xc_functional_eval                  20 11.0    0.000    0.000    0.893    0.893
+ pbe_lda_eval                        20 12.0    0.892    0.892    0.892    0.892
+ qs_rho_update_rho_low               21  5.0    0.000    0.000    0.805    0.805
+ calculate_rho_elec                  21  6.0    0.028    0.028    0.805    0.805
+ density_rs2pw                       21  7.0    0.001    0.001    0.684    0.684
+ sum_up_and_integrate                20  8.0    0.000    0.000    0.490    0.490
+ integrate_v_rspace                  20  9.0    0.000    0.000    0.473    0.473
+ pw_gather_s                        165 11.4    0.395    0.395    0.395    0.395
+ potential_pw2rs                     20 10.0    0.002    0.002    0.365    0.365
+ pw_scatter_s                       200 11.9    0.276    0.276    0.276    0.276
  -------------------------------------------------------------------------------
 
  The number of warnings for this run is : 0
  
  -------------------------------------------------------------------------------
-  **** **** ******  **  PROGRAM ENDED AT                 2026-12-22 17:57:32.422
+  **** **** ******  **  PROGRAM ENDED AT                 2026-12-22 21:14:04.171
  ***** ** ***  *** **   PROGRAM RAN ON                                    node01
  **    ****   ******    PROGRAM RAN BY                                  user
- ***** **    ** ** **   PROGRAM PROCESS ID                               3700507
+ ***** **    ** ** **   PROGRAM PROCESS ID                                764466
   **** **  *******  **  PROGRAM STOPPED IN /scratch/...

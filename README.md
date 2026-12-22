@@ -20,7 +20,9 @@ Errors in the routine `multisecant_mixing` (`src/qs_gspace_mixing.F`) of the cur
 6. A constant 0.1 overrides `MAX_STEP`, so that larger values have no effect.
 7. `NBUFFER` is documented as the number of previous steps, but one step fewer is used; with `NBUFFER 1` every step starts from the initial density.
 
-The change also sets new default values, `MAX_STEP` 0.4 (was 0.1) and `R_FACTOR` 0 (was 0.05). R_FACTOR limits σ to R |p|/|g_n|, as in the paper. CP2K stops the SCF when the density matrix changes by less than `EPS_SCF` from step to step. With the old values σ becomes so small that this can happen far from the converged density: see the table "old defaults", up to 1E-3 Ha for MgO.
+The change also sets new default values, `MAX_STEP` 0.4 (was 0.1) and `R_FACTOR` 0 (was 0.05). R_FACTOR limits σ to R |p|/|g_n|, as in the paper. CP2K stops the SCF when the density matrix changes by less than `EPS_SCF` from step to step. With the old values σ becomes so small that this can happen far from the converged density: see the table "old defaults".
+
+Lower bound of the step size: with R_FACTOR > 0, σ = R |p|/|g_n| is zero if g_n is orthogonal to all stored residual differences, because then p = 0. The density would never change again. Therefore σ is at least 0.1 MAX_STEP. `two_mode/` shows this case with two density modes, one stored step along mode 1 and a residual along mode 2, mixed with the routine of CP2K: without the lower bound the density stays constant, with it the density converges in three steps (`two_mode/output.txt`). A first version of this pull request had no lower bound; its results for the 52 runs with R_FACTOR > 0 were 18 of 26 (values of the paper) and 9 of 26 (old defaults) at the reference energy instead of 24 and 10. The energies with R_FACTOR 0 (default) are the same in all printed digits.
 
 ## Test sets
 
@@ -45,8 +47,8 @@ First set (13 systems on 1 and 2 MPI ranks, 26 runs for every setting):
 | MULTISECANT_MIXING, defaults | the current CP2K master | 3 of 26 | 0 of 26 |
 | MULTISECANT_MIXING, defaults | this pull request | 26 of 26 | 24 of 26 |
 | MULTISECANT_MIXING, values of the paper | the current CP2K master | 3 of 26 | 0 of 26 |
-| MULTISECANT_MIXING, values of the paper | this pull request | 26 of 26 | 18 of 26 |
-| MULTISECANT_MIXING, R_FACTOR 0.05, MAX_STEP 0.1 (old defaults) | this pull request | 24 of 26 | 9 of 26 |
+| MULTISECANT_MIXING, values of the paper | this pull request | 26 of 26 | 24 of 26 |
+| MULTISECANT_MIXING, R_FACTOR 0.05, MAX_STEP 0.1 (old defaults) | this pull request | 26 of 26 | 10 of 26 |
 
 Second set (8 systems on 2 MPI ranks):
 
@@ -57,7 +59,7 @@ Second set (8 systems on 2 MPI ranks):
 | MULTISECANT_MIXING, defaults | the current CP2K master | 0 of 8 | 0 of 8 |
 | MULTISECANT_MIXING, defaults | this pull request | 8 of 8 | 8 of 8 |
 
-With the change and default values, the two runs outside the limit are MgO on 1 and 2 ranks (1.4E-6 Ha). With the values of the paper they are the water box, Al, O2 and H2O with two spin channels (1.3E-6 to 1.8E-6 Ha). MULTISECANT_MIXING needs about as many SCF steps as BROYDEN_MIXING (7 to 39 against 8 to 27).
+With the change and default values, the two runs outside the limit are MgO on 1 and 2 ranks (1.4E-6 Ha). With the values of the paper they are the water box on 1 and 2 ranks (2.0E-6 Ha). MULTISECANT_MIXING needs about as many SCF steps as BROYDEN_MIXING (7 to 39 against 8 to 27).
 
 All runs: [table_all_cases.md](table_all_cases.md). The energies of all `BROYDEN_MIXING` runs are identical to all printed digits with and without the change.
 

@@ -18,10 +18,10 @@
  DBCSR| Split modifier for TAS multiplication algorithm                  1.0E+00 (U)
 
 
-  **** **** ******  **  PROGRAM STARTED AT               2026-12-22 17:58:05.113
+  **** **** ******  **  PROGRAM STARTED AT               2026-12-22 21:14:19.378
  ***** ** ***  *** **   PROGRAM STARTED ON                                node01
  **    ****   ******    PROGRAM STARTED BY                              user
- ***** **    ** ** **   PROGRAM PROCESS ID                               3710162
+ ***** **    ** ** **   PROGRAM PROCESS ID                                768124
   **** **  *******  **  PROGRAM STARTED IN /scratch/...
 
  CP2K| version string:                 CP2K version 2026.2 (Development Version)
@@ -29,7 +29,7 @@
  CP2K| cp2kflags: omp libint fftw3 libxc libxc_gpu parallel scalapack spglib ope
  CP2K|            nblas libwignernj
  CP2K| is freely available from                            https://www.cp2k.org/
- CP2K| Program compiled at                                   2026-12-22 17:54:57
+ CP2K| Program compiled at                                   2026-12-22 21:05:21
  CP2K| Program compiled on                                                node01
  CP2K| Program compiled with                                  GCC version 14.3.0
  CP2K| Program compiled for                                               x86_64
@@ -67,12 +67,12 @@
  MEMORY| system memory details [Kb]
  MEMORY|                        rank 0           min           max       average
  MEMORY| MemTotal            526933628     526933628     526933628     526933628
- MEMORY| MemFree             114247028     114247028     114247028     114247028
- MEMORY| Buffers                   564           564           564           564
- MEMORY| Cached               57613500      57613500      57613500      57613500
- MEMORY| Slab                 35417576      35417576      35417576      35417576
- MEMORY| SReclaimable         29463728      29463728      29463728      29463728
- MEMORY| MemLikelyFree       191116028     191116028     191116028     191116028
+ MEMORY| MemFree             247124716     247124716     247124716     247124716
+ MEMORY| Buffers                   580           580           580           580
+ MEMORY| Cached               77931656      77931656      77931656      77931656
+ MEMORY| Slab                 40416384      40416384      40416384      40416384
+ MEMORY| SReclaimable         34385000      34385000      34385000      34385000
+ MEMORY| MemLikelyFree       349430384     349430384     349430384     349430384
 
  GLOBAL| FFT backend in use                                                 FFTW
  GLOBAL| FFTW guru interface                                                   T
@@ -150,107 +150,77 @@
   Step     Update method      Time    Convergence         Total energy    Change
   ------------------------------------------------------------------------------
      1 NoMix/Diag. 0.40E+00    0.6     0.68393014      -135.8225051383 -1.36E+02
-     2 MSec./Diag. 0.40E+00    1.1     0.28727743      -127.5929261856  8.23E+00
-     3 MSec./Diag. 0.40E+00    1.1     0.00808496      -139.8172972750 -1.22E+01
-     4 MSec./Diag. 0.40E+00    1.1     0.04013628      -138.1168099801  1.70E+00
-     5 MSec./Diag. 0.40E+00    1.1     0.05147401      -135.9033991862  2.21E+00
-     6 MSec./Diag. 0.40E+00    1.1     0.00556828      -137.5856299271 -1.68E+00
-     7 MSec./Diag. 0.40E+00    1.1     0.01028826      -137.4490604116  1.37E-01
-     8 MSec./Diag. 0.40E+00    1.1     0.00162066      -137.7078724237 -2.59E-01
-     9 MSec./Diag. 0.40E+00    1.1     0.00141449      -137.7588423051 -5.10E-02
-    10 MSec./Diag. 0.40E+00    1.1     0.00140762      -137.7443041563  1.45E-02
-    11 MSec./Diag. 0.40E+00    1.2     0.00005960      -137.7146795835  2.96E-02
-    12 MSec./Diag. 0.40E+00    1.2     0.00008127      -137.7144164899  2.63E-04
-    13 MSec./Diag. 0.40E+00    1.1     0.00003604      -137.7159513918 -1.53E-03
-    14 MSec./Diag. 0.40E+00    1.2     0.00026009      -137.7206826395 -4.73E-03
-    15 MSec./Diag. 0.40E+00    1.1     0.00008083      -137.7252934068 -4.61E-03
-    16 MSec./Diag. 0.40E+00    1.1     0.00059695      -137.7376073340 -1.23E-02
-    17 MSec./Diag. 0.40E+00    1.1     0.00006828      -137.7488507357 -1.12E-02
-    18 MSec./Diag. 0.40E+00    1.1     0.00011440      -137.7503894199 -1.54E-03
-    19 MSec./Diag. 0.40E+00    1.1     0.00016525      -137.7493453405  1.04E-03
-    20 MSec./Diag. 0.40E+00    1.1     0.00006592      -137.7465166389  2.83E-03
-    21 MSec./Diag. 0.40E+00    1.1     0.00014820      -137.7482919205 -1.78E-03
-    22 MSec./Diag. 0.40E+00    1.1     0.00034195      -137.7416813270  6.61E-03
-    23 MSec./Diag. 0.40E+00    1.1     0.00007821      -137.7323229471  9.36E-03
-    24 MSec./Diag. 0.40E+00    1.1     0.00019721      -137.7299952945  2.33E-03
-    25 MSec./Diag. 0.40E+00    1.1     0.00008196      -137.7355764320 -5.58E-03
-    26 MSec./Diag. 0.40E+00    1.1     0.00005943      -137.7349247184  6.52E-04
-    27 MSec./Diag. 0.40E+00    1.1     0.00010788      -137.7376806540 -2.76E-03
-    28 MSec./Diag. 0.40E+00    1.1     0.00055362      -137.7475026926 -9.82E-03
-    29 MSec./Diag. 0.40E+00    1.1     0.00002796      -137.7540283770 -6.53E-03
-    30 MSec./Diag. 0.40E+00    1.1     0.00003857      -137.7539390050  8.94E-05
-    31 MSec./Diag. 0.40E+00    1.1     0.00007922      -137.7500644380  3.87E-03
-    32 MSec./Diag. 0.40E+00    1.1     0.00003847      -137.7507697138 -7.05E-04
-    33 MSec./Diag. 0.40E+00    1.1     0.00042671      -137.7420760944  8.69E-03
-    34 MSec./Diag. 0.40E+00    1.1     0.00002308      -137.7330320232  9.04E-03
-    35 MSec./Diag. 0.40E+00    1.1     0.00001634      -137.7322236663  8.08E-04
-    36 MSec./Diag. 0.40E+00    1.1     0.00001221      -137.7321779335  4.57E-05
-    37 MSec./Diag. 0.40E+00    1.1     0.00001247      -137.7330064399 -8.29E-04
-    38 MSec./Diag. 0.40E+00    1.1     0.00001903      -137.7338905745 -8.84E-04
-    39 MSec./Diag. 0.40E+00    1.1     0.00002345      -137.7351425882 -1.25E-03
-    40 MSec./Diag. 0.40E+00    1.1     0.00007805      -137.7353619963 -2.19E-04
-    41 MSec./Diag. 0.40E+00    1.1     0.00001554      -137.7342124233  1.15E-03
-    42 MSec./Diag. 0.40E+00    1.1     0.00001141      -137.7338637882  3.49E-04
-    43 MSec./Diag. 0.40E+00    1.1     0.00001540      -137.7330633669  8.00E-04
-    44 MSec./Diag. 0.40E+00    1.1     0.00001380      -137.7322847272  7.79E-04
-    45 MSec./Diag. 0.40E+00    1.1     0.00004691      -137.7308870869  1.40E-03
-    46 MSec./Diag. 0.40E+00    1.1     0.00008009      -137.7305674418  3.20E-04
-    47 MSec./Diag. 0.40E+00    1.1     0.00000589      -137.7316881119 -1.12E-03
-    48 MSec./Diag. 0.40E+00    1.1     0.00001512      -137.7317380700 -5.00E-05
-    49 MSec./Diag. 0.40E+00    1.1     0.00001016      -137.7319773515 -2.39E-04
-    50 MSec./Diag. 0.40E+00    1.1     0.00002555      -137.7325738296 -5.96E-04
-    51 MSec./Diag. 0.40E+00    1.1     0.00001396      -137.7334061047 -8.32E-04
-    52 MSec./Diag. 0.40E+00    1.1     0.00001304      -137.7332700546  1.36E-04
-    53 MSec./Diag. 0.40E+00    1.1     0.00000849      -137.7327089479  5.61E-04
-    54 MSec./Diag. 0.40E+00    1.1     0.00015012      -137.7337074728 -9.99E-04
-    55 MSec./Diag. 0.40E+00    1.1     0.00001779      -137.7327283043  9.79E-04
-    56 MSec./Diag. 0.40E+00    1.1     0.00001276      -137.7330893282 -3.61E-04
-    57 MSec./Diag. 0.40E+00    1.1     0.00001072      -137.7335763754 -4.87E-04
-    58 MSec./Diag. 0.40E+00    1.1     0.00000461      -137.7337832792 -2.07E-04
-    59 MSec./Diag. 0.40E+00    1.1     0.00000328      -137.7338580486 -7.48E-05
-    60 MSec./Diag. 0.40E+00    1.1     0.00000813      -137.7338026483  5.54E-05
-    61 MSec./Diag. 0.40E+00    1.1     0.00001098      -137.7333986225  4.04E-04
-    62 MSec./Diag. 0.40E+00    1.1     0.00000431      -137.7331143903  2.84E-04
-    63 MSec./Diag. 0.40E+00    1.1     0.00000604      -137.7329099604  2.04E-04
-    64 MSec./Diag. 0.40E+00    1.1     0.00000358      -137.7327906740  1.19E-04
-    65 MSec./Diag. 0.40E+00    1.1     0.00000713      -137.7327051095  8.56E-05
-    66 MSec./Diag. 0.40E+00    1.1     0.00000506      -137.7326858002  1.93E-05
-    67 MSec./Diag. 0.40E+00    1.1     0.00000490      -137.7328800386 -1.94E-04
-    68 MSec./Diag. 0.40E+00    1.1     0.00000263      -137.7329944647 -1.14E-04
-    69 MSec./Diag. 0.40E+00    1.1     0.00001342      -137.7328216382  1.73E-04
-    70 MSec./Diag. 0.40E+00    1.1     0.00000501      -137.7324495148  3.72E-04
-    71 MSec./Diag. 0.40E+00    1.1     0.00000840      -137.7323414109  1.08E-04
-    72 MSec./Diag. 0.40E+00    1.1     0.00000293      -137.7322090506  1.32E-04
-    73 MSec./Diag. 0.40E+00    1.2     0.00000713      -137.7320875460  1.22E-04
-    74 MSec./Diag. 0.40E+00    1.1     0.00000346      -137.7319004842  1.87E-04
-    75 MSec./Diag. 0.40E+00    1.1     0.00003641      -137.7324613322 -5.61E-04
-    76 MSec./Diag. 0.40E+00    1.1     0.00001048      -137.7329079644 -4.47E-04
-    77 MSec./Diag. 0.40E+00    1.1     0.00001456      -137.7327381560  1.70E-04
-    78 MSec./Diag. 0.40E+00    1.2     0.00000430      -137.7325654586  1.73E-04
-    79 MSec./Diag. 0.40E+00    1.1     0.00001997      -137.7321506867  4.15E-04
-    80 MSec./Diag. 0.40E+00    1.1     0.00000406      -137.7315776063  5.73E-04
-    81 MSec./Diag. 0.40E+00    1.1     0.00004022      -137.7312977554  2.80E-04
-    82 MSec./Diag. 0.40E+00    1.1     0.00000161      -137.7314602401 -1.62E-04
-    83 MSec./Diag. 0.40E+00    1.1     0.00001251      -137.7316128983 -1.53E-04
-    84 MSec./Diag. 0.40E+00    1.1     0.00000207      -137.7317724241 -1.60E-04
-    85 MSec./Diag. 0.40E+00    1.1     0.00000078      -137.7317825926 -1.02E-05
-    86 MSec./Diag. 0.40E+00    1.1     0.00000115      -137.7317518099  3.08E-05
-    87 MSec./Diag. 0.40E+00    1.1     0.00000130      -137.7317542459 -2.44E-06
-    88 MSec./Diag. 0.40E+00    1.1     0.00000057      -137.7317584199 -4.17E-06
-    89 MSec./Diag. 0.40E+00    1.1     0.00000059      -137.7317516024  6.82E-06
-    90 MSec./Diag. 0.40E+00    1.1     0.00000077      -137.7317491068  2.50E-06
-    91 MSec./Diag. 0.40E+00    1.1     0.00000038      -137.7317421914  6.92E-06
-    92 MSec./Diag. 0.40E+00    1.1     0.00000055      -137.7317194932  2.27E-05
-    93 MSec./Diag. 0.40E+00    1.1     0.00000067      -137.7317117895  7.70E-06
-    94 MSec./Diag. 0.40E+00    1.1     0.00000044      -137.7317153676 -3.58E-06
-    95 MSec./Diag. 0.40E+00    1.1     0.00000306      -137.7318014303 -8.61E-05
-    96 MSec./Diag. 0.40E+00    1.1     0.00000017      -137.7318785617 -7.71E-05
-    97 MSec./Diag. 0.40E+00    1.1     0.00000025      -137.7318769934  1.57E-06
-    98 MSec./Diag. 0.40E+00    1.1     0.00000088      -137.7318730956  3.90E-06
-    99 MSec./Diag. 0.40E+00    1.1     0.00000017      -137.7318642097  8.89E-06
-   100 MSec./Diag. 0.40E+00    1.1     0.00000055      -137.7318589878  5.22E-06
+     2 MSec./Diag. 0.40E+00    1.0     0.28727743      -127.5929261856  8.23E+00
+     3 MSec./Diag. 0.40E+00    1.1     0.00837851      -139.7985031036 -1.22E+01
+     4 MSec./Diag. 0.40E+00    1.1     0.02716573      -137.7014440015  2.10E+00
+     5 MSec./Diag. 0.40E+00    1.1     0.01609514      -136.9876350909  7.14E-01
+     6 MSec./Diag. 0.40E+00    1.1     0.00550948      -137.6339815480 -6.46E-01
+     7 MSec./Diag. 0.40E+00    1.1     0.00508430      -137.5655262989  6.85E-02
+     8 MSec./Diag. 0.40E+00    1.1     0.00320422      -137.7188214716 -1.53E-01
+     9 MSec./Diag. 0.40E+00    1.1     0.00082193      -137.7402077680 -2.14E-02
+    10 MSec./Diag. 0.40E+00    1.1     0.00002994      -137.7198531009  2.04E-02
+    11 MSec./Diag. 0.40E+00    1.1     0.00093794      -137.7265166584 -6.66E-03
+    12 MSec./Diag. 0.40E+00    1.1     0.00001440      -137.7316477058 -5.13E-03
+    13 MSec./Diag. 0.40E+00    1.1     0.00027340      -137.7347677931 -3.12E-03
+    14 MSec./Diag. 0.40E+00    1.1     0.00001347      -137.7369732119 -2.21E-03
+    15 MSec./Diag. 0.40E+00    1.1     0.00019972      -137.7351386107  1.83E-03
+    16 MSec./Diag. 0.40E+00    1.1     0.00002737      -137.7329175144  2.22E-03
+    17 MSec./Diag. 0.40E+00    1.1     0.00004351      -137.7319434326  9.74E-04
+    18 MSec./Diag. 0.40E+00    1.1     0.00002797      -137.7307074397  1.24E-03
+    19 MSec./Diag. 0.40E+00    1.1     0.00000945      -137.7305607175  1.47E-04
+    20 MSec./Diag. 0.40E+00    1.1     0.00007693      -137.7316597732 -1.10E-03
+    21 MSec./Diag. 0.40E+00    1.1     0.00000237      -137.7309593960  7.00E-04
+    22 MSec./Diag. 0.40E+00    1.1     0.00003883      -137.7311078343 -1.48E-04
+    23 MSec./Diag. 0.40E+00    1.1     0.00000382      -137.7317049248 -5.97E-04
+    24 MSec./Diag. 0.40E+00    1.1     0.00000853      -137.7319436040 -2.39E-04
+    25 MSec./Diag. 0.40E+00    1.1     0.00000547      -137.7320788876 -1.35E-04
+    26 MSec./Diag. 0.40E+00    1.1     0.00000518      -137.7319848497  9.40E-05
+    27 MSec./Diag. 0.40E+00    1.1     0.00000160      -137.7320073531 -2.25E-05
+    28 MSec./Diag. 0.40E+00    1.1     0.00002431      -137.7319621711  4.52E-05
+    29 MSec./Diag. 0.40E+00    1.1     0.00000128      -137.7316918472  2.70E-04
+    30 MSec./Diag. 0.40E+00    1.1     0.00000483      -137.7318351189 -1.43E-04
+    31 MSec./Diag. 0.40E+00    1.2     0.00000145      -137.7320048279 -1.70E-04
+    32 MSec./Diag. 0.40E+00    1.1     0.00000312      -137.7319781104  2.67E-05
+    33 MSec./Diag. 0.40E+00    1.1     0.00000257      -137.7319369979  4.11E-05
+    34 MSec./Diag. 0.40E+00    1.1     0.00000406      -137.7319670789 -3.01E-05
+    35 MSec./Diag. 0.40E+00    1.1     0.00000188      -137.7319956708 -2.86E-05
+    36 MSec./Diag. 0.40E+00    1.1     0.00000223      -137.7319200888  7.56E-05
+    37 MSec./Diag. 0.40E+00    1.1     0.00000228      -137.7318429561  7.71E-05
+    38 MSec./Diag. 0.40E+00    1.1     0.00000128      -137.7318520614 -9.11E-06
+    39 MSec./Diag. 0.40E+00    1.1     0.00000827      -137.7319051085 -5.30E-05
+    40 MSec./Diag. 0.40E+00    1.1     0.00000136      -137.7318336246  7.15E-05
+    41 MSec./Diag. 0.40E+00    1.1     0.00000258      -137.7318407980 -7.17E-06
+    42 MSec./Diag. 0.40E+00    1.1     0.00000123      -137.7319132496 -7.25E-05
+    43 MSec./Diag. 0.40E+00    1.1     0.00000454      -137.7319725767 -5.93E-05
+    44 MSec./Diag. 0.40E+00    1.1     0.00000093      -137.7319672842  5.29E-06
+    45 MSec./Diag. 0.40E+00    1.1     0.00000664      -137.7319444217  2.29E-05
+    46 MSec./Diag. 0.40E+00    1.1     0.00000110      -137.7320221883 -7.78E-05
+    47 MSec./Diag. 0.40E+00    1.1     0.00000149      -137.7320173174  4.87E-06
+    48 MSec./Diag. 0.40E+00    1.1     0.00000086      -137.7319696307  4.77E-05
+    49 MSec./Diag. 0.40E+00    1.1     0.00000523      -137.7319526927  1.69E-05
+    50 MSec./Diag. 0.40E+00    1.1     0.00000073      -137.7319786966 -2.60E-05
+    51 MSec./Diag. 0.40E+00    1.1     0.00000328      -137.7319818760 -3.18E-06
+    52 MSec./Diag. 0.40E+00    1.1     0.00000086      -137.7319466164  3.53E-05
+    53 MSec./Diag. 0.40E+00    1.1     0.00000230      -137.7319913436 -4.47E-05
+    54 MSec./Diag. 0.40E+00    1.1     0.00000060      -137.7320672743 -7.59E-05
+    55 MSec./Diag. 0.40E+00    1.1     0.00000549      -137.7320655027  1.77E-06
+    56 MSec./Diag. 0.40E+00    1.2     0.00000058      -137.7320323841  3.31E-05
+    57 MSec./Diag. 0.40E+00    1.1     0.00000302      -137.7320422961 -9.91E-06
+    58 MSec./Diag. 0.40E+00    1.1     0.00000040      -137.7320880855 -4.58E-05
+    59 MSec./Diag. 0.40E+00    1.1     0.00000243      -137.7320533748  3.47E-05
+    60 MSec./Diag. 0.40E+00    1.1     0.00000097      -137.7319808358  7.25E-05
+    61 MSec./Diag. 0.40E+00    1.1     0.00000065      -137.7319703257  1.05E-05
+    62 MSec./Diag. 0.40E+00    1.1     0.00000217      -137.7319959408 -2.56E-05
+    63 MSec./Diag. 0.40E+00    1.1     0.00000043      -137.7320156660 -1.97E-05
+    64 MSec./Diag. 0.40E+00    1.1     0.00000175      -137.7320467948 -3.11E-05
+    65 MSec./Diag. 0.40E+00    1.1     0.00000097      -137.7320945595 -4.78E-05
+    66 MSec./Diag. 0.40E+00    1.1     0.00000611      -137.7320860484  8.51E-06
+    67 MSec./Diag. 0.40E+00    1.1     0.00000013      -137.7320180337  6.80E-05
+    68 MSec./Diag. 0.40E+00    1.1     0.00000021      -137.7320106072  7.43E-06
+    69 MSec./Diag. 0.40E+00    1.1     0.00000049      -137.7320019115  8.70E-06
+    70 MSec./Diag. 0.40E+00    1.1     0.00000007      -137.7319929414  8.97E-06
 
-  Leaving inner SCF loop after reaching   100 steps.
+  *** SCF run converged in    70 steps ***
 
 
   Electronic density on regular grids:        -63.9999999255        0.0000000745
@@ -260,26 +230,245 @@
 
   Overlap energy of the core charge distribution:               0.00000054488023
   Self energy of the core charge distribution:               -354.77723997390120
-  Core Hamiltonian energy:                                    104.01128764115828
-  Hartree energy:                                             147.11088841687899
-  Exchange-correlation energy:                                -34.07679561676704
+  Core Hamiltonian energy:                                    104.01122861616309
+  Hartree energy:                                             147.11082674406825
+  Exchange-correlation energy:                                -34.07680887259392
 
-  Total energy:                                              -137.73185898775077
+  Total energy:                                              -137.73199294138357
 
- *******************************************************************************
- *   ___                                                                       *
- *  /   \                                                                      *
- * [ABORT]                                                                     *
- *  \___/     SCF run NOT converged. To continue the calculation regardless,   *
- *    |             please set the keyword IGNORE_CONVERGENCE_FAILURE.         *
- *  O/|                                                                        *
- * /| |                                                                        *
- * / \                                                           qs_scf.F:1046 *
- *******************************************************************************
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]           -137.731992941383567
+
+ -------------------------------------------------------------------------------
+ -                                                                             -
+ -                                DBCSR STATISTICS                             -
+ -                                                                             -
+ -------------------------------------------------------------------------------
+ COUNTER                                    TOTAL       BLAS       SMM       ACC
+ flops     5 x     5 x    32             15232000       0.0%    100.0%      0.0%     
+ flops    13 x     5 x    32             18636800       0.0%    100.0%      0.0%     
+ flops     5 x    13 x    32             18636800       0.0%    100.0%      0.0%     
+ flops    13 x    13 x    32             27256320       0.0%    100.0%      0.0%     
+ flops inhomo. stacks                           0       0.0%      0.0%      0.0%
+ flops total                        79.761920E+06       0.0%    100.0%      0.0%
+ flops max/rank                     79.761920E+06       0.0%    100.0%      0.0%
+ matmuls inhomo. stacks                         0       0.0%      0.0%      0.0%
+ matmuls total                              21000       0.0%    100.0%      0.0%
+ number of processed stacks                   280       0.0%    100.0%      0.0%
+ average stack size                                     0.0      75.0       0.0
+ marketing flops                   151.674880E+06
+ -------------------------------------------------------------------------------
+ # multiplications                             70
+ max memory usage/rank               1.616527E+09
+ # max total images/rank                        1
+ # max 3D layers                                1
+ # MPI messages exchanged                       0
+ -------------------------------------------------------------------------------
+ -                                                                             -
+ -                      DBCSR MESSAGE PASSING PERFORMANCE                      -
+ -                                                                             -
+ -------------------------------------------------------------------------------
+ ROUTINE             CALLS      AVE VOLUME [Bytes]
+ MP_Bcast                5                     12.
+ MP_Allreduce          377                      9.
+ MP_Alltoall           630                  21239.
+ MP_ISend              280                    480.
+ MP_IRecv              280                    480.
+ -------------------------------------------------------------------------------
+
+ -------------------------------------------------------------------------------
+ -                                                                             -
+ -                                GRID STATISTICS                              -
+ -                                                                             -
+ -------------------------------------------------------------------------------
+ LP    KERNEL             BACKEND                              COUNT     PERCENT
+ 2     collocate ortho    CPU                                1724093      28.75%
+ 2     integrate ortho    CPU                                1699810      28.34%
+ 3     collocate ortho    CPU                                1105825      18.44%
+ 3     integrate ortho    CPU                                1090250      18.18%
+ 4     collocate ortho    CPU                                 190280       3.17%
+ 4     integrate ortho    CPU                                 187600       3.13%
+ 0     collocate general  CPU                                     24       0.00%
+ -------------------------------------------------------------------------------
+ -------------------------------------------------------------------------------
+ -                                                                             -
+ -                             FFT TIMING REPORT                               -
+ -                                                                             -
+ -------------------------------------------------------------------------------
+ ROUTINE                          CALLS           SELF TIME          TOTAL TIME
+                                          AVERAGE   MAXIMUM   AVERAGE   MAXIMUM
+ library                           1281     0.000     0.000     2.315     2.315
+ 3d_local                          1265     0.003     0.003     2.306     2.306
+ 3d_l_bw_i_72_72_72                 490     1.204     1.204     1.204     1.204
+ 3d_l_fw_i_72_72_72                 352     1.038     1.038     1.038     1.038
+ 3d_l_bw_i_40_40_40                  70     0.026     0.026     0.026     0.026
+ 3d_l_fw_i_40_40_40                  71     0.024     0.024     0.024     0.024
+ register_3d_local                   16     0.000     0.000     0.009     0.009
+ 3d_l_bw_i_24_24_24                  70     0.005     0.005     0.005     0.005
+ 3d_l_fw_i_24_24_24                  71     0.005     0.005     0.005     0.005
+ register_3d_l_bw_i_24_24_24          1     0.003     0.003     0.003     0.003
+ register_3d_l_fw_i_24_24_24          1     0.002     0.002     0.002     0.002
+ register_3d_l_fw_i_40_40_40          1     0.001     0.001     0.001     0.001
+ register_3d_l_bw_i_40_40_40          1     0.001     0.001     0.001     0.001
+ register_3d_l_fw_i_72_72_72          1     0.001     0.001     0.001     0.001
+ 3d_l_fw_i_15_15_15                  71     0.001     0.001     0.001     0.001
+ register_3d_l_bw_i_72_72_72          1     0.001     0.001     0.001     0.001
+ 3d_l_bw_i_15_15_15                  70     0.001     0.001     0.001     0.001
+ register_3d_l_fw_o_24_24_24          1     0.000     0.000     0.000     0.000
+ register_3d_l_bw_o_24_24_24          1     0.000     0.000     0.000     0.000
+ register_3d_l_bw_o_40_40_40          1     0.000     0.000     0.000     0.000
+ register_3d_l_bw_o_72_72_72          1     0.000     0.000     0.000     0.000
+ register_3d_l_fw_o_40_40_40          1     0.000     0.000     0.000     0.000
+ register_3d_l_fw_o_72_72_72          1     0.000     0.000     0.000     0.000
+ register_3d_l_bw_i_15_15_15          1     0.000     0.000     0.000     0.000
+ register_3d_l_fw_i_15_15_15          1     0.000     0.000     0.000     0.000
+ register_3d_l_fw_o_15_15_15          1     0.000     0.000     0.000     0.000
+ register_3d_l_bw_o_15_15_15          1     0.000     0.000     0.000     0.000
+ -------------------------------------------------------------------------------
+
+ -------------------------------------------------------------------------------
+ -                                                                             -
+ -                          OFFLOAD MEMPOOL STATISTICS                         -
+ -                                                                             -
+ -------------------------------------------------------------------------------
+ Memory consumption                Number of allocations  Used [MiB]  Size [MiB]
+ Host                                                  6           4           4
+ -------------------------------------------------------------------------------
+
+ MEMORY| Estimated peak process memory [MiB]                                 797
+
+ -------------------------------------------------------------------------------
+ -                                                                             -
+ -                         MESSAGE PASSING PERFORMANCE                         -
+ -                                                                             -
+ -------------------------------------------------------------------------------
+
+ ROUTINE             CALLS      AVE VOLUME [Bytes]
+ MP_Group                5
+ MP_Bcast               70                      4.
+ MP_Allreduce          655                     29.
+ MP_Sync                74
+ MP_Alltoall            75                 527251.
+ -------------------------------------------------------------------------------
 
 
- ===== Routine Calling Stack ===== 
+ -------------------------------------------------------------------------------
+ -                                                                             -
+ -                           R E F E R E N C E S                               -
+ -                                                                             -
+ -------------------------------------------------------------------------------
+ 
+ CP2K version 2026.2 (Development Version), the CP2K developers group (2026).
+ CP2K is freely available from https://www.cp2k.org/ .
+ 
+ M. Iannuzzi, J. Wilhelm, F. Stein, A. Bussy, H. Elgabarty, D. Golze, A. Hehn, 
+ M. Graml, S. Marek, B. Sertcan Gökmen, C. Schran, H. Forbert, R. Z. 
+ Khaliullin, A. Kozhevnikov, M. Taillefumier, R. Meli, V. V. Rybkin, M. Brehm, 
+ R. Schade, O. Schütt, J. V. Pototschnig, H. Mirhosseini, A. Knüpfer, D. Marx, 
+ M. Krack, J. Hutter, T. D. Kühne.
+ J. Phys. Chem. B 130, 1237-1310 (2026).
+ The CP2K Program Package Made Simple.
+ https://doi.org/10.1021/acs.jpcb.5c05851
 
-            3 scf_env_do_scf
-            2 qs_energies
-            1 CP2K
+ T. D. Kühne, M. Iannuzzi, M. Del Ben, V. V. Rybkin, P. Seewald, F. Stein, T. 
+ Laino, R. Z. Khaliullin, O. Schütt, F. Schiffmann, D. Golze, J. Wilhelm, S. 
+ Chulkov, M. H. Bani-Hashemian, V. Weber, U. Borstnik, M. Taillefumier, A. S. 
+ Jakobovits, A. Lazzaro, H. Pabst, T. Müller, R. Schade, M. Guidon, S. 
+ Andermatt, N. Holmberg, G. K. Schenter, A. Hehn, A. Bussy, F. Belleflamme, G. 
+ Tabacchi, A. Glöß, M. Lass, I. Bethune, C. J. Mundy, C. Plessl, M. Watkins, 
+ J. VandeVondele, M. Krack, J. Hutter.
+ J. Chem. Phys. 152, 194103 (2020).
+ CP2K: An electronic structure and molecular dynamics software package - 
+ Quickstep: Efficient and accurate electronic structure calculations.
+ https://doi.org/10.1063/5.0007045
+
+ O. Schuett, P. Messmer, J. Hutter, J. VandeVondele.
+ Electronic Structure Calculations on Graphics Processing Units, 173-190 (2016).
+ GPU-Accelerated Sparse Matrix-Matrix Multiplication for Linear Scaling Density 
+ Functional Theory.
+ https://doi.org/10.1002/9781118670712.ch8
+
+ U. Borstnik, J. VandeVondele, V. Weber, J. Hutter.
+ Parallel Comput. 40, 47-58 (2014).
+ Sparse matrix multiplication: The distributed block-compressed sparse row 
+ library.
+ https://doi.org/10.1016/j.parco.2014.03.012
+
+ J. VandeVondele, J. Hutter.
+ J. Chem. Phys. 127, 114105 (2007).
+ Gaussian basis sets for accurate calculations on molecular systems in gas and 
+ condensed phases.
+ https://doi.org/10.1063/1.2770708
+
+ J. VandeVondele, M. Krack, F. Mohamed, M. Parrinello, T. Chassaing, J. Hutter.
+ Comput. Phys. Commun. 167, 103-128 (2005).
+ QUICKSTEP: Fast and accurate density functional calculations using a mixed 
+ Gaussian and plane waves approach.
+ https://doi.org/10.1016/j.cpc.2004.12.014
+
+ M. Krack.
+ Theor. Chem. Acc. 114, 145-152 (2005).
+ Pseudopotentials for H to Kr optimized for gradient-corrected 
+ exchange-correlation functionals.
+ https://doi.org/10.1007/s00214-005-0655-y
+
+ C. Hartwigsen, S. Goedecker, J. Hutter.
+ Phys. Rev. B 58, 3641-3662 (1998).
+ Relativistic separable dual-space Gaussian pseudopotentials from H to Rn.
+ https://doi.org/10.1103/PhysRevB.58.3641
+
+ G. Lippert, J. Hutter, M. Parrinello.
+ Mol. Phys. 92, 477-487 (1997).
+ A hybrid Gaussian and plane wave density functional scheme.
+ https://doi.org/10.1080/002689797170220
+
+ S. Goedecker, M. Teter, J. Hutter.
+ Phys. Rev. B 54, 1703-1710 (1996).
+ Separable dual-space Gaussian pseudopotentials.
+ https://doi.org/10.1103/PhysRevB.54.1703
+
+ J. P. Perdew, K. Burke, M. Ernzerhof.
+ Phys. Rev. Lett. 77, 3865-3868 (1996).
+ Generalized gradient approximation made simple.
+ https://doi.org/10.1103/PhysRevLett.77.3865
+
+
+ -------------------------------------------------------------------------------
+ -                                                                             -
+ -                                T I M I N G                                  -
+ -                                                                             -
+ -------------------------------------------------------------------------------
+ SUBROUTINE                       CALLS  ASD         SELF TIME        TOTAL TIME
+                                MAXIMUM       AVERAGE  MAXIMUM  AVERAGE  MAXIMUM
+ CP2K                                 1  1.0    0.004    0.004   78.367   78.367
+ qs_energies                          1  2.0    0.000    0.000   78.301   78.301
+ scf_env_do_scf                       1  3.0    0.000    0.000   77.619   77.619
+ scf_env_do_scf_inner_loop           70  4.0    0.006    0.006   77.618   77.618
+ qs_ks_update_qs_env                 70  5.0    0.001    0.001   42.927   42.927
+ rebuild_ks_matrix                   70  6.0    0.000    0.000   42.919   42.919
+ qs_ks_build_kohn_sham_matrix        70  7.0    0.010    0.010   42.919   42.919
+ sum_up_and_integrate                70  8.0    0.001    0.001   38.236   38.236
+ integrate_v_rspace                  70  9.0    0.002    0.002   38.220   38.220
+ grid_integrate_task_list            70 10.0   37.889   37.889   37.889   37.889
+ qs_rho_update_rho_low               71  5.0    0.000    0.000   30.119   30.119
+ calculate_rho_elec                  71  6.0    0.049    0.049   30.119   30.119
+ grid_collocate_task_list            71  7.0   29.505   29.505   29.505   29.505
+ gspace_mixing                       69  5.0    0.091    0.091    4.743    4.743
+ multisecant_mixing                  69  6.0    4.418    4.418    4.419    4.419
+ qs_vxc_create                       70  8.0    0.001    0.001    4.300    4.300
+ xc_vxc_pw_create                    70  9.0    0.076    0.076    4.299    4.299
+ xc_rho_set_and_dset_create          70 10.0    0.235    0.235    3.103    3.103
+ fft_wrap_pw1pw2                   1265  9.7    0.008    0.008    2.854    2.854
+ fft_wrap_pw1pw2_150                842 10.8    0.005    0.005    2.751    2.751
+ fft3d_s                           1265 11.7    2.310    2.310    2.310    2.310
+ xc_functional_eval                  70 11.0    0.001    0.001    2.102    2.102
+ pbe_lda_eval                        70 12.0    2.101    2.101    2.101    2.101
+ -------------------------------------------------------------------------------
+
+ The number of warnings for this run is : 0
+ 
+ -------------------------------------------------------------------------------
+  **** **** ******  **  PROGRAM ENDED AT                 2026-12-22 21:15:44.723
+ ***** ** ***  *** **   PROGRAM RAN ON                                    node01
+ **    ****   ******    PROGRAM RAN BY                                  user
+ ***** **    ** ** **   PROGRAM PROCESS ID                                768124
+  **** **  *******  **  PROGRAM STOPPED IN /scratch/...
