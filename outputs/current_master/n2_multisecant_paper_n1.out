@@ -1,0 +1,285 @@
+ DBCSR| CPU Multiplication driver                                           XSMM (U)
+ DBCSR| Multrec recursion limit                                              512 (U)
+ DBCSR| Multiplication stack size                                           1000 (D)
+ DBCSR| Maximum elements for images                                    UNLIMITED (U)
+ DBCSR| Multiplicative factor virtual images                                   1 (U)
+ DBCSR| Use multiplication densification                                       T (D)
+ DBCSR| Multiplication size stacks                                             3 (U)
+ DBCSR| Use memory pool for CPU allocation                                     F (U)
+ DBCSR| Number of 3D layers                                               SINGLE (U)
+ DBCSR| Use MPI memory allocation                                              F (U)
+ DBCSR| Use RMA algorithm                                                      F (U)
+ DBCSR| Use Communication thread                                               T (U)
+ DBCSR| Communication thread load                                             87 (D)
+ DBCSR| MPI: My process id                                                     0
+ DBCSR| MPI: Number of processes                                               1
+ DBCSR| OMP: Current number of threads                                         1
+ DBCSR| OMP: Max number of threads                                             1
+ DBCSR| Split modifier for TAS multiplication algorithm                  1.0E+00 (U)
+
+
+  **** **** ******  **  PROGRAM STARTED AT               2026-12-22 18:09:49.264
+ ***** ** ***  *** **   PROGRAM STARTED ON                                node01
+ **    ****   ******    PROGRAM STARTED BY                              user
+ ***** **    ** ** **   PROGRAM PROCESS ID                               3812705
+  **** **  *******  **  PROGRAM STARTED IN /scratch/...
+
+ CP2K| version string:                 CP2K version 2026.2 (Development Version)
+ CP2K| source code revision number:                                   f6f46be501
+ CP2K| cp2kflags: omp libint fftw3 libxc libxc_gpu parallel scalapack spglib ope
+ CP2K|            nblas libwignernj
+ CP2K| is freely available from                            https://www.cp2k.org/
+ CP2K| Program compiled at                                   2026-12-22 16:38:42
+ CP2K| Program compiled on                                                node01
+ CP2K| Program compiled with                                  GCC version 14.3.0
+ CP2K| Program compiled for                                               x86_64
+ CP2K| Program compiled in    /scratch/...
+ CP2K| Program executable     /scratch/...
+ CP2K| Data directory path    /scratch/...
+ CP2K| Input file name        /scratch/...
+
+ GLOBAL| Force Environment number                                              1
+ GLOBAL| Basis set file name                                        BASIS_MOLOPT
+ GLOBAL| Potential file name                                      GTH_POTENTIALS
+ GLOBAL| MM Potential file name                                     MM_POTENTIAL
+ GLOBAL| Coordinate file name                                      __STD_INPUT__
+ GLOBAL| Method name                                                        CP2K
+ GLOBAL| Project name                                       n2_multisecant_paper
+ GLOBAL| Run type                                                         ENERGY
+ GLOBAL| FFT library                                                     DEFAULT
+ GLOBAL| Diagonalization library                                       ScaLAPACK
+ GLOBAL| Cholesky decomposition library                                ScaLAPACK
+ GLOBAL| DGEMM library                                                      BLAS
+ GLOBAL| Direct generalized diagonalization                            automatic
+ GLOBAL| Orthonormality check for eigenvectors                          DISABLED
+ GLOBAL| Matrix multiplication library                                 ScaLAPACK
+ GLOBAL| All-to-all communication in single precision                          F
+ GLOBAL| Grid backend                                                       AUTO
+ GLOBAL| Global print level                                                  LOW
+ GLOBAL| MPI I/O enabled                                                       T
+ GLOBAL| Total number of message passing processes                             1
+ GLOBAL| Number of distributed systems (nodes)                                 1
+ GLOBAL| Number of threads for this process                                    1
+ GLOBAL| This output is from process                                           0
+ GLOBAL| OpenMP stack size per thread (OMP_STACKSIZE)                    default
+ GLOBAL| CPU model name                          AMD EPYC 9655 96-Core Processor
+
+ MEMORY| system memory details [Kb]
+ MEMORY|                        rank 0           min           max       average
+ MEMORY| MemTotal            526933628     526933628     526933628     526933628
+ MEMORY| MemFree             173582044     173582044     173582044     173582044
+ MEMORY| Buffers                   564           564           564           564
+ MEMORY| Cached               51334492      51334492      51334492      51334492
+ MEMORY| Slab                 35405108      35405108      35405108      35405108
+ MEMORY| SReclaimable         29452904      29452904      29452904      29452904
+ MEMORY| MemLikelyFree       244180196     244180196     244180196     244180196
+
+ GLOBAL| FFT backend in use                                                 FFTW
+ GLOBAL| FFTW guru interface                                                   T
+
+ GENERATE|  Preliminary Number of Bonds generated:                             0
+ GENERATE|  Achieved consistency in connectivity generation.
+
+ *******************************************************************************
+ *******************************************************************************
+ **                                                                           **
+ **     #####                         ##              ##                      **
+ **    ##   ##            ##          ##              ##                      **
+ **   ##     ##                       ##            ######                    **
+ **   ##     ##  ##   ##  ##   #####  ##  ##   ####   ##    #####    #####    **
+ **   ##     ##  ##   ##  ##  ##      ## ##   ##      ##   ##   ##  ##   ##   **
+ **   ##  ## ##  ##   ##  ##  ##      ####     ###    ##   ######   ######    **
+ **    ##  ###   ##   ##  ##  ##      ## ##      ##   ##   ##       ##        **
+ **     #######   #####   ##   #####  ##  ##  ####    ##    #####   ##        **
+ **           ##                                                    ##        **
+ **                                                                           **
+ **                                                ... make the atoms dance   **
+ **                                                                           **
+ **            Copyright (C) by CP2K developers group (2000-2026)             **
+ **                      J. Chem. Phys. 152, 194103 (2020)                    **
+ **                                                                           **
+ *******************************************************************************
+
+
+ TOTAL NUMBERS AND MAXIMUM NUMBERS
+
+  Total number of            - Atomic kinds:                                   1
+                             - Atoms:                                          2
+                             - Shell sets:                                     2
+                             - Shells:                                        10
+                             - Primitive Cartesian functions:                 10
+                             - Cartesian basis functions:                     28
+                             - Spherical basis functions:                     26
+
+  Maximum angular momentum of- Orbital basis functions:                        2
+                             - Local part of the GTH pseudopotential:          2
+                             - Non-local part of the GTH pseudopotential:      0
+
+
+ SCF PARAMETERS         Density guess:                                    ATOMIC
+                        --------------------------------------------------------
+                        max_scf:                                             100
+                        max_scf_history:                                       0
+                        max_diis:                                              4
+                        --------------------------------------------------------
+                        eps_scf:                                        1.00E-07
+                        eps_scf_history:                                0.00E+00
+                        eps_diis:                                       1.00E-01
+                        eps_eigval:                                     1.00E-05
+                        --------------------------------------------------------
+                        level_shift [a.u.]:                             0.000000
+                        SCF update method:                                MIXING
+                        --------------------------------------------------------
+                        Mixing method:                        MULTISECANT_MIXING
+                                                charge density mixing in g-space
+                        --------------------------------------------------------
+                        No outer SCF
+
+ Extrapolation method: initial_guess
+
+ Number of electrons:                                                         10
+ Number of occupied orbitals:                                                  5
+ Number of molecular orbitals:                                                 5
+
+ Number of orbital functions:                                                 26
+ Number of independent orbital functions:                                     26
+
+
+ SCF WAVEFUNCTION OPTIMIZATION
+
+  Step     Update method      Time    Convergence         Total energy    Change
+  ------------------------------------------------------------------------------
+     1 NoMix/Diag. 0.40E+00    0.2     0.83740903       -19.6383938433 -1.96E+01
+     2 MSec./Diag. 0.40E+00    0.2     0.07713442       -19.0727921860  5.66E-01
+     3 MSec./Diag. 0.40E+00    0.2     0.06790956       -19.7763802176 -7.04E-01
+     4 MSec./Diag. 0.40E+00    0.2     0.00058996       -20.0903599380 -3.14E-01
+     5 MSec./Diag. 0.40E+00    0.2     0.00636185       -20.0314042335  5.90E-02
+     6 MSec./Diag. 0.40E+00    0.3     0.00334588       -19.9857380010  4.57E-02
+     7 MSec./Diag. 0.40E+00    0.3     0.00124305       -19.9809569824  4.78E-03
+     8 MSec./Diag. 0.40E+00    0.3     0.00272519       -20.0007622640 -1.98E-02
+     9 MSec./Diag. 0.40E+00    0.4     0.01127337       -20.0738507389 -7.31E-02
+    10 MSec./Diag. 0.40E+00    0.4     0.00241060       -20.1475300640 -7.37E-02
+    11 MSec./Diag. 0.40E+00    0.4     0.01608944       -20.0853237078  6.22E-02
+    12 MSec./Diag. 0.40E+00    0.4     0.01738137       -20.0902046524 -4.88E-03
+    13 MSec./Diag. 0.40E+00    0.4     0.09600248       -19.8203687440  2.70E-01
+    14 MSec./Diag. 0.40E+00    0.4     0.05474940       -19.6232260762  1.97E-01
+    15 MSec./Diag. 0.40E+00    0.4     0.01392097       -19.9043819880 -2.81E-01
+    16 MSec./Diag. 0.40E+00    0.4     0.00687920       -20.0355693671 -1.31E-01
+    17 MSec./Diag. 0.40E+00    0.4     0.01700775       -20.5274375254 -4.92E-01
+    18 MSec./Diag. 0.40E+00    0.4     0.03042942       -20.1884345622  3.39E-01
+    19 MSec./Diag. 0.40E+00    0.4     0.02730014       -19.9726957087  2.16E-01
+    20 MSec./Diag. 0.40E+00    0.4     0.01258103       -19.9190508410  5.36E-02
+    21 MSec./Diag. 0.40E+00    0.4     0.02681544       -19.9246194494 -5.57E-03
+    22 MSec./Diag. 0.40E+00    0.4     0.01322628       -20.1701309379 -2.46E-01
+    23 MSec./Diag. 0.40E+00    0.4     0.04743660       -19.5320673522  6.38E-01
+    24 MSec./Diag. 0.40E+00    0.4     0.25184309       -18.3244613856  1.21E+00
+    25 MSec./Diag. 0.40E+00    0.4     0.35917945       -21.5505850745 -3.23E+00
+    26 MSec./Diag. 0.40E+00    0.4     0.26070107       -23.7819514212 -2.23E+00
+    27 MSec./Diag. 0.40E+00    0.4     0.71372820       -14.4580613082  9.32E+00
+    28 MSec./Diag. 0.40E+00    0.4     0.59238364       -21.2974166538 -6.84E+00
+    29 MSec./Diag. 0.40E+00    0.4     2.81735523       637.3764022319  6.59E+02
+    30 MSec./Diag. 0.40E+00    0.4     3.13597123       522.4477403876 -1.15E+02
+    31 MSec./Diag. 0.40E+00    0.4     3.02103039       239.9312513601 -2.83E+02
+    32 MSec./Diag. 0.40E+00    0.4     3.00221832       191.5229256712 -4.84E+01
+    33 MSec./Diag. 0.40E+00    0.7     2.46375986       143.6336227213 -4.79E+01
+    34 MSec./Diag. 0.40E+00    0.7     3.59736094       102.2631596539 -4.14E+01
+    35 MSec./Diag. 0.40E+00    0.5     8.21188468       251.3902813410  1.49E+02
+    36 MSec./Diag. 0.40E+00    0.4     8.71058938       185.4064145607 -6.60E+01
+    37 MSec./Diag. 0.40E+00    0.4     5.08304900       191.7564471187  6.35E+00
+    38 MSec./Diag. 0.40E+00    0.4     4.91536261       927.1009193287  7.35E+02
+    39 MSec./Diag. 0.40E+00    0.4     1.54670523     16107.7405723305  1.52E+04
+    40 MSec./Diag. 0.40E+00    0.4    17.61557478    889752.1048316825  8.74E+05
+    41 MSec./Diag. 0.40E+00    0.4     5.94384830   2820807.4303113343  1.93E+06
+    42 MSec./Diag. 0.40E+00    0.4     7.11300574   2204252.8021779628 -6.17E+05
+    43 MSec./Diag. 0.40E+00    0.4     8.23526512   9740227.5277869403  7.54E+06
+    44 MSec./Diag. 0.40E+00    0.4     9.83565173   4823881.9452291802 -4.92E+06
+    45 MSec./Diag. 0.40E+00    0.4     9.48771112   4707367.1787592387 -1.17E+05
+    46 MSec./Diag. 0.40E+00    0.4    10.98169487   3924181.1533099622 -7.83E+05
+    47 MSec./Diag. 0.40E+00    0.4    10.08507960  15586839.9612903651  1.17E+07
+    48 MSec./Diag. 0.40E+00    0.4    19.61084491 286501686.7164587379  2.71E+08
+    49 MSec./Diag. 0.40E+00    0.4     7.39889175 383919281.7812126875  9.74E+07
+    50 MSec./Diag. 0.40E+00    0.4     7.00885683 829410123.6029081345  4.45E+08
+    51 MSec./Diag. 0.40E+00    0.4    14.43890671 ********************  4.76E+09
+    52 MSec./Diag. 0.40E+00    0.4     3.48843149 ********************  1.44E+09
+    53 MSec./Diag. 0.40E+00    0.4    21.12461319 ********************  1.55E+09
+    54 MSec./Diag. 0.40E+00    0.4     6.85249075 ********************  8.33E+11
+    55 MSec./Diag. 0.40E+00    0.4    13.76013412 ********************  1.36E+12
+    56 MSec./Diag. 0.40E+00    0.4     9.29748751 ********************  3.37E+11
+    57 MSec./Diag. 0.40E+00    0.4    22.07984700 ********************  6.18E+11
+    58 MSec./Diag. 0.40E+00    0.4    24.15879784 ********************  1.31E+12
+    59 MSec./Diag. 0.40E+00    0.4     7.46951113 ********************  4.09E+12
+    60 MSec./Diag. 0.40E+00    0.4    17.44044328 ********************  7.57E+13
+    61 MSec./Diag. 0.40E+00    0.4    11.00840273 ********************  1.25E+14
+    62 MSec./Diag. 0.40E+00    0.4    10.57421986 ********************  9.09E+16
+    63 MSec./Diag. 0.40E+00    0.4    10.10695977 ******************** -6.11E+16
+    64 MSec./Diag. 0.40E+00    0.4    26.20469841 ********************  3.27E+16
+    65 MSec./Diag. 0.40E+00    0.4    29.42704729 ******************** -1.75E+16
+    66 MSec./Diag. 0.40E+00    0.4    29.44815962 ********************  3.85E+16
+    67 MSec./Diag. 0.40E+00    0.4    29.43050407 ******************** -5.07E+16
+    68 MSec./Diag. 0.40E+00    0.4    20.78900669 ********************  2.67E+17
+    69 MSec./Diag. 0.40E+00    0.4     9.73197230 ********************  1.37E+20
+    70 MSec./Diag. 0.40E+00    0.4    35.92820287 ********************  1.33E+21
+    71 MSec./Diag. 0.40E+00    0.4    35.97124418 ********************  1.41E+22
+    72 MSec./Diag. 0.40E+00    0.4     0.25356087 ******************** -1.26E+22
+    73 MSec./Diag. 0.40E+00    0.4    15.55116401 ******************** -1.46E+21
+    74 MSec./Diag. 0.40E+00    0.4     9.61820965 ******************** -4.62E+20
+    75 MSec./Diag. 0.40E+00    0.4    15.25543304 ******************** -5.81E+18
+    76 MSec./Diag. 0.40E+00    0.4    14.87902610 ********************  1.51E+21
+    77 MSec./Diag. 0.40E+00    0.4    14.91116674 ********************  4.76E+21
+    78 MSec./Diag. 0.40E+00    0.4    29.10188925 ********************  1.42E+22
+    79 MSec./Diag. 0.40E+00    0.4    28.89336262 ********************  6.16E+24
+    80 MSec./Diag. 0.40E+00    0.4    24.18895091 ********************  9.09E+24
+    81 MSec./Diag. 0.40E+00    0.4    28.08111560 ********************  4.40E+23
+    82 MSec./Diag. 0.40E+00    0.4    53.18579405 ******************** -4.29E+24
+    83 MSec./Diag. 0.40E+00    0.3    50.22912661 ******************** -1.20E+24
+    84 MSec./Diag. 0.40E+00    0.4    27.93779730 ********************  1.96E+25
+    85 MSec./Diag. 0.40E+00    0.4    30.93228752 ******************** -1.82E+25
+    86 MSec./Diag. 0.40E+00    0.3    30.84647184 ******************** -3.84E+24
+    87 MSec./Diag. 0.40E+00    0.3    27.29300636 ******************** -1.13E+24
+    88 MSec./Diag. 0.40E+00    0.3     6.88467417 ********************  1.02E+25
+    89 MSec./Diag. 0.40E+00    0.4    15.92468303 ********************  2.26E+24
+    90 MSec./Diag. 0.40E+00    0.4    15.29491407 ********************  5.61E+25
+    91 MSec./Diag. 0.40E+00    0.4    10.29982473 ********************  9.33E+25
+    92 MSec./Diag. 0.40E+00    0.4    29.22113299 ********************  1.61E+25
+    93 MSec./Diag. 0.40E+00    0.3    16.33614495 ********************  5.89E+26
+    94 MSec./Diag. 0.40E+00    0.4    36.19712563 ******************** -3.67E+26
+    95 MSec./Diag. 0.40E+00    0.4    33.10947073 ********************  3.26E+26
+    96 MSec./Diag. 0.40E+00    0.3    15.94569207 ********************  1.13E+27
+    97 MSec./Diag. 0.40E+00    0.3     0.05301186 ********************  2.04E+28
+    98 MSec./Diag. 0.40E+00    0.3     8.82505670 ******************** -2.69E+27
+    99 MSec./Diag. 0.40E+00    0.4     4.99403371 ********************  7.38E+28
+   100 MSec./Diag. 0.40E+00    0.4     5.52165287 ********************  1.33E+29
+
+  Leaving inner SCF loop after reaching   100 steps.
+
+
+  Electronic density on regular grids:   60867837.8195194155 60867847.8195194155
+  Core density on regular grids:               10.0000000000       -0.0000000000
+  Total charge density on r-space grids: 60867847.8195194155
+  Total charge density g-space grids:    60867847.8320091516
+
+  Overlap energy of the core charge distribution:               0.00000267729490
+  Self energy of the core charge distribution:                -49.70123767949080
+  Core Hamiltonian energy:                                     14.30058505461410
+  Hartree energy:                                      *************************
+  Exchange-correlation energy:                         *************************
+
+  Total energy:                                        *************************
+
+ *******************************************************************************
+ *   ___                                                                       *
+ *  /   \                                                                      *
+ * [ABORT]                                                                     *
+ *  \___/     SCF run NOT converged. To continue the calculation regardless,   *
+ *    |             please set the keyword IGNORE_CONVERGENCE_FAILURE.         *
+ *  O/|                                                                        *
+ * /| |                                                                        *
+ * / \                                                           qs_scf.F:1046 *
+ *******************************************************************************
+
+
+ ===== Routine Calling Stack ===== 
+
+            3 scf_env_do_scf
+            2 qs_energies
+            1 CP2K
